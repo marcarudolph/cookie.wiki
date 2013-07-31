@@ -1,6 +1,5 @@
 ```
 {
-    "id": 42,
     "name": "erdferkel-im-schlafrock",
     "origin": {
         "system": "ck",
