@@ -29,7 +29,7 @@
     "servings": "6",
     "ingedients": [
         {
-            "name": "Rindfleisch",
+            "name": "Erdferkel Halsstück",
             "comment": "",
             "quantity": 500,
             "unit": "g"
