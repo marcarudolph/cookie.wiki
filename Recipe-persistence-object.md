@@ -1,6 +1,6 @@
 ```
 {
-    "name": "erdferkel-im-schlafrock",
+    "name": "Erdferkel-im-Schlafrock",
     "origin": {
         "system": "ck",
         "id": "1009181206020021",
