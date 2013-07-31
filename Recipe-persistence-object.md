@@ -1,6 +1,7 @@
 ```
 {
     "id": 42,
+    "friendly_name": "erdferkel-im-schlafrock",
     "origin": {
         "system": "ck",
         "id": "1009181206020021",
