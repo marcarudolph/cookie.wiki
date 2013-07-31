@@ -1,7 +1,7 @@
 ```
 {
     "id": 42,
-    "friendly_name": "erdferkel-im-schlafrock",
+    "name": "erdferkel-im-schlafrock",
     "origin": {
         "system": "ck",
         "id": "1009181206020021",
@@ -13,8 +13,8 @@
         },
         "url": "http://www.asdf.de/rezepte/erdferkel-im-schlafrock.html"
     },
-    "name": "Erdferkel im Schlafrock",
-    "subheading": "Rezept von Gang Namstyle",
+    "title": "Erdferkel im Schlafrock",
+    "subtitle": "Rezept von Gang Namstyle",
     "date": "1206021225",
     "skill_level": "normal",
     "rating": {
