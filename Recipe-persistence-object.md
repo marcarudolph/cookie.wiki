@@ -8,7 +8,7 @@
         "user_name": "Pol-Pot",
         "rating": {
             "average": 4.5,
-            "votes": "41"
+            "votes": 109
         },
         "url": "http://www.asdf.de/rezepte/erdferkel-im-schlafrock.html"
     },
@@ -26,7 +26,7 @@
         "Jetzt bei kleiner Hitze etwa 60 - 90 Minuten köcheln lassen (hin und wieder umrühren, damit am Boden nichts anbrennt).",
         "Dazu körniger Reis oder Nudeln (Fusilli, Farfalle, Rigatoni) oder auch Stampfkartoffeln"
     ],
-    "servings": "6",
+    "servings": 6,
     "ingedients": [
         {
             "name": "Erdferkel Halsstück",
