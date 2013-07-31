@@ -57,12 +57,6 @@
             "user_name": "brunhilde1m"
         }
     ],
-    "videos": [
-        {
-            "url": "http://www.youtube.com/watch?v=oHg5SJYRHA0",
-            "user_name": "piccolomaxi"
-        }
-    ],
     "tags": [
         "Afrika",
         "Hauptspeise",
