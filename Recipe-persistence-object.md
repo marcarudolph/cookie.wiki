@@ -1,6 +1,7 @@
 ```
 {
     "_id": "Erdferkel-im-Schlafrock",
+    "type": "recipe",
     "origin": {
         "system": "ck",
         "id": "1009181206020021",
