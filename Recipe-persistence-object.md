@@ -37,8 +37,7 @@
         {
             "name": "Paprikaschote(n)",
             "comment": ", rote",
-            "quantity": 2,
-            "unit": "g"
+            "quantity": 2
         }
     ],
     "preparation_time": 20,
