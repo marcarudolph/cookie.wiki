@@ -1,1 +1,1 @@
-db.users.insert({"_id":"https://www.google.com/accounts/o8/id?id=AItOawnx5FdBCcRVKdbq003rj51NcreCXLlGtHk","email":"marc.a.rudolph@gmail.com","groups":{"admin":true,"users":true}});
+db.users.insert({"_id":"https://www.google.com/accounts/o8/id?id=YourIdentifier","email":"john@doe.com","groups":{"admin":true,"users":true}});
