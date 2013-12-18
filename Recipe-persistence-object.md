@@ -27,7 +27,7 @@
         "Dazu körniger Reis oder Nudeln (Fusilli, Farfalle, Rigatoni) oder auch Stampfkartoffeln"
     ],
     "servings": 6,
-    "ingedients": [
+    "ingredients": [
         {
             "name": "Erdferkel Halsstück",
             "comment": "",
