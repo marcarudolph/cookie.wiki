@@ -1,1 +1,1 @@
-db.users.insert({"_id":"https://www.google.com/accounts/o8/id?id=YourIdentifier","email":"john@doe.com","groups":{"admin":true,"users":true}});
+curl -XPUT 'http://192.168.59.103:9243/cookie/user/https%3A%2F%2Fwww.google.com%2Faccounts%2Fo8%2Fid%3Fid%3DAItOawnPKhOP-sZ5sAraq-NpSJAD-LnKyXpbfBs' -d '{"email":"john@doe.com","groups":{"admin":true,"users":true}}'
